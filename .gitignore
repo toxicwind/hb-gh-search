@@ -1,0 +1,14 @@
+target/
+**/target/
+node_modules/
+hb-gh-search-web/node_modules/
+hb-gh-search-web/dist/
+dist/
+.pnpm-store/
+.DS_Store
+.env
+.env.*
+.idea/
+.vscode/
+*.log
+pnpm-lock.yaml
